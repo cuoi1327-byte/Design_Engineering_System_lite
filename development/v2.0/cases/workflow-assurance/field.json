@@ -1,0 +1,26 @@
+{
+  "vacancies": [
+    {
+      "day": "Mon",
+      "shift": "Early"
+    },
+    {
+      "day": "Mon",
+      "shift": "Late"
+    }
+  ],
+  "eligible_assignments": [
+    {
+      "day": "Mon",
+      "shift": "Early",
+      "worker": "A1",
+      "cost_pence": 1300
+    },
+    {
+      "day": "Mon",
+      "shift": "Late",
+      "worker": "A2",
+      "cost_pence": 1500
+    }
+  ]
+}

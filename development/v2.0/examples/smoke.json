@@ -1,0 +1,1 @@
+{"grain":"group_counts","title":"Synthetic specimen intake","metric":"Trays logged on time","unit":"trays","period":"Fixed verification window","task":"diagnose","target":0.9,"groups":[{"name":"Intake north","met":17,"total":20},{"name":"Intake south","met":19,"total":20},{"name":"Remote intake","met":null,"total":null}]}

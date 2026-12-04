@@ -1,0 +1,19 @@
+{
+  "grain": "ordered_interval",
+  "title": "Release",
+  "unit": "trays",
+  "observations": [
+    {
+      "period": "Mon",
+      "low": 6,
+      "actual": 5,
+      "high": 8
+    },
+    {
+      "period": "Tue",
+      "low": 6,
+      "actual": 7,
+      "high": 8
+    }
+  ]
+}

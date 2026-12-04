@@ -1,0 +1,13 @@
+{
+  "currency": "GBP",
+  "unit_price": "62",
+  "unit_cost": "29",
+  "annual_fixed": "700",
+  "upfront": "2500",
+  "discount_rate": "0.08",
+  "volumes": [
+    45,
+    70,
+    100
+  ]
+}

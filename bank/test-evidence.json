@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "V2-VISUAL-SYNTHESIS-EVIDENCE",
+      "source": "docs/VISUAL-MECHANISMS.md",
+      "provenance": "CP420 internal synthesis; scope recorded in docs/EVALUATION.md",
+      "product_context": "Quality decision brief and laboratory evidence monitor",
+      "description": "Aligned evidence regions use a shared viewport origin. Quantitative positions are mapped against explicit domains and elastic tracks retain non-scaling endpoint marks. Checks distinguish unknown, observed, and out-of-range inputs.",
+      "scope": "Supplementary v2.0 evidence only. Suitable when a declared domain supports a position comparison. No change to released v1.0 guidance or routing.",
+      "applicable_principles": [
+        "Choose layout and typography by deliverable and task",
+        "Use separators only where they explain a scale or group",
+        "Use shared alignment and proportionate emphasis",
+        "Retain exact values, uncertainty and missingness alongside graphical encodings"
+      ],
+      "exceptions": [
+        "No universal layout, palette, or aesthetic grade",
+        "Do not join independent analytical grains by position",
+        "Known Chrome geometry and bounded numeric checks only; independent professional assessment and native print are open"
+      ],
+      "knowledge_type": "project_observation",
+      "preference_status": "not_applicable",
+      "application_status": "tested",
+      "verification_status": "verified",
+      "version": 1
+    }
+  ]
+}

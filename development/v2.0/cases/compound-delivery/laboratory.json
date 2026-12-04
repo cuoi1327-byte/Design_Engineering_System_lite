@@ -1,0 +1,24 @@
+{
+  "title": "Specimen intake and release",
+  "period": "Synthetic fixed window",
+  "edition": "monitor",
+  "questions": [
+    {
+      "id": "coverage",
+      "question": "Which groups are below target?",
+      "input": "examples/smoke.json"
+    },
+    {
+      "id": "release",
+      "question": "When did releases fall outside the planned range?",
+      "input": "examples/release.json"
+    }
+  ],
+  "conditions": [
+    {
+      "panel": "coverage",
+      "metric": "coverage_count",
+      "min": 2
+    }
+  ]
+}

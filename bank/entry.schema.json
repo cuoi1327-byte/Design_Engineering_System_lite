@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "source",
+    "provenance",
+    "product_context",
+    "description",
+    "scope",
+    "applicable_principles",
+    "exceptions",
+    "knowledge_type",
+    "preference_status",
+    "application_status",
+    "verification_status",
+    "version"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+$"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product_context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicable_principles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "knowledge_type": {
+      "type": "string",
+      "enum": [
+        "external_reference",
+        "project_observation",
+        "system_guidance",
+        "confirmed_preference"
+      ]
+    },
+    "preference_status": {
+      "type": "string",
+      "enum": [
+        "not_applicable",
+        "candidate",
+        "liked",
+        "rejected",
+        "confirmed"
+      ]
+    },
+    "application_status": {
+      "type": "string",
+      "enum": [
+        "not_applicable",
+        "untested",
+        "tested",
+        "approved_for_project"
+      ]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "unverified",
+        "source_checked",
+        "verified",
+        "failed"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "palette": {
+      "$ref": "palette.schema.json"
+    }
+  }
+}

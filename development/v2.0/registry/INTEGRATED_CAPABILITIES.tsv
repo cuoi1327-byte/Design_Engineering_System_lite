@@ -1,0 +1,5 @@
+id	path	evidence	grade	grain	rejection
+T-COMPARE	contextual-comparison	cases/contextual-comparison/build.py	L3	group_counts	No common cohort or missing declared ordered periods for a trend
+T-BANDS	evidence-bands	cases/evidence-bands/build.py	L3	annual_cashflow|ordered_interval	Unpaired envelopes or unsupported period/cash assumptions
+T-ALLOCATE-2	capacity-flow	cases/capacity-flow/model.py	L3	origin_destination_period	More than two origins, partial-service mode or infeasible all-demand plan
+T-MIX	mix-diagnostics	cases/mix-diagnostics/analysis_model.py	L3	group_arm_binary_count	Incomplete cohorts withhold adjusted results; no causal or significance inference
